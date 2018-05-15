@@ -1,4 +1,3 @@
-# Creating A New Project
 This is a walkthrough tutorial for building a project from scratch. We are building a Vue project using webpack-simple, https://github.com/vuejs-templates/webpack-simple.
 
 We must first install vue-cli and initialize a project
